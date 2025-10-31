@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Twitch Last Follow</title>
+    <link
+      rel="icon"
+      type="img/png"
+      href="IMG Ordner/Website Icon Ordner/Twitch-Icon-Logo.png"
+    />
+    <link rel="stylesheet" href="twitch-last-follow.css" />
+    <script
+      type="text/javascript"
+      src="https://unpkg.com/@streamerbot/client/dist/streamerbot-client.js"
+    ></script>
+    <script type="module" defer src="twitch-last-follow.js"></script>
+  </head>
+  <body>
+    <div id="backgroundContainerId" class="background-container">
+      <div id="backgroundColorContainerId" class="background-color-container">
+        <img
+          width="300"
+          height="300"
+          id="lastFollowImgId"
+          src=""
+          alt=""
+          class="last-follow-img"
+          loading="eager"
+        />
+      </div>
+    </div>
+    <div id="lastFollowContainerId" class="last-follow-container">
+      <h1 id="lastFollowTitleId" class="last-follow-title"></h1>
+    </div>
+  </body>
+</html>
